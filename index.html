@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="hr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RetroIT - Udruga za Retro PC i Gaming</title>
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=VT323&display=swap" rel="stylesheet">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+    <meta name="description"
+        content="Dobrodošli na službenu stranicu udruge Retro Garage. Mi se bavimo očuvanjem retro računala, amigama, C64 i organizacijom LAN partyja.">
+</head>
+
+<body>
+    <div class="crt-overlay"></div>
+
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top retro-nav">
+        <div class="container">
+            <a class="navbar-brand crt-text mb-0 h1" href="#">>_ Retro Garage</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="#home" data-i18n="navHome">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#about" data-i18n="navAbout">O nama</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#activities" data-i18n="navActivities">Aktivnosti</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contact" data-i18n="navContact">Kontakt</a>
+                    </li>
+                    <li class="nav-item ms-lg-3 mt-2 mt-lg-0 d-flex align-items-center">
+                        <button id="langToggleBtn" class="btn btn-outline-success btn-sm btn-retro">EN</button>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header id="home" class="hero-section d-flex align-items-center justify-content-center text-center">
+        <div class="container z-index-1 mt-5">
+            <h1 class="display-3 retro-title mb-4"><span id="typewriter-text"></span><span class="cursor">_</span></h1>
+            <p class="lead retro-subtitle mb-5" data-i18n="heroSubtitle">Očuvanje digitalne povijesti. Od 8 bita do
+                prvih Pentiuma.</p>
+            <a href="#about" class="btn btn-retro btn-lg px-5 py-3" data-i18n="btnLoad">Učitaj sustav...</a>
+        </div>
+    </header>
+
+    <!-- O nama -->
+    <section id="about" class="py-5 bg-darker">
+        <div class="container py-5 mt-4">
+            <div class="row align-items-center">
+                <div class="col-lg-6 mb-4 mb-lg-0">
+                    <h2 class="section-title mb-4" data-i18n="aboutTitle">C:\> dir "O_Nama"</h2>
+                    <p class="retro-body" data-i18n="aboutP1">
+                        Mi smo entuzijasti posvećeni očuvanju i oživljavanju retro računala. Naša misija je sačuvati
+                        hardver koji je oblikovao devedesete i osamdesete godine prošlog stoljeća.
+                    </p>
+                    <p class="retro-body" data-i18n="aboutP2">
+                        Od popravka starih Amiga i Commodore sustava, do sastavljanja ultimativnih Windows 98 strojeva
+                        za 3dfx Voodoo gaming.
+                    </p>
+                </div>
+                <div class="col-lg-6">
+                    <div class="retro-frame p-3 shadow-neon">
+                        <pre class="terminal-text mb-0"><code>Microsoft(R) Windows 98
+   (C)Copyright Microsoft Corp 1981-1999.
+
+C:\WINDOWS> ping localhost -n 4
+Pinging localhost [127.0.0.1] with 32 bytes of data:
+Reply from 127.0.0.1: bytes=32 time&lt;10ms TTL=128
+Reply from 127.0.0.1: bytes=32 time&lt;10ms TTL=128
+Reply from 127.0.0.1: bytes=32 time&lt;10ms TTL=128
+Reply from 127.0.0.1: bytes=32 time&lt;10ms TTL=128
+
+Ping statistics for 127.0.0.1:
+    Packets: Sent = 4, Received = 4, Lost = 0
+C:\WINDOWS> _</code></pre>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Aktivnosti -->
+    <section id="activities" class="py-5">
+        <div class="container py-5">
+            <h2 class="section-title text-center mb-5" data-i18n="activitiesTitle">System.Log("Aktivnosti")</h2>
+            <div class="row g-4">
+                <div class="col-md-6 col-lg-4">
+                    <div class="card retro-card h-100 shadow-neon">
+                        <div class="card-img-wrapper">
+                            <img src="images/repair.png" class="card-img-top" alt="Popravak starih računala">
+                        </div>
+                        <div class="card-body">
+                            <h5 class="card-title text-neon-green" data-i18n="hrRestoreTitle">Hardverska Restauracija
+                            </h5>
+                            <p class="card-text" data-i18n="hrRestoreDesc">Zamjena kondenzatora, popravak napajanja i
+                                čišćenje legendarnih ploča
+                                kako bi ponovno radile.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <div class="card retro-card h-100 shadow-neon">
+                        <div class="card-img-wrapper">
+                            <img src="images/lan.png" class="card-img-top" alt="Retro LAN Party">
+                        </div>
+                        <div class="card-body">
+                            <h5 class="card-title text-neon-magenta" data-i18n="lanTitle">LAN Partyji</h5>
+                            <p class="card-text" data-i18n="lanDesc">Quake III, Unreal Tournament i StarCraft. Spajamo
+                                se preko BNC kablova
+                                i Budi se nostalgija.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <div class="card retro-card h-100 shadow-neon">
+                        <div class="card-img-top placeholder-img d-flex align-items-center justify-content-center"
+                            style="height: 250px;">
+                            <span class="fs-1 crt-text">SYS_OK</span>
+                        </div>
+                        <div class="card-body">
+                            <h5 class="card-title text-neon-cyan" data-i18n="softConsTitle">Konzervacija Softvera</h5>
+                            <p class="card-text" data-i18n="softConsDesc">Backupiranje starih disketa, kreiranje imagea
+                                diskova i čuvanje i
+                                testiranje abandonware naslova.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Kontakt -->
+    <section id="contact" class="py-5 bg-darker border-top-retro">
+        <div class="container py-5">
+            <div class="row justify-content-center">
+                <div class="col-lg-8 text-center border p-5 retro-border shadow-neon">
+                    <h2 class="section-title mb-4" data-i18n="contactTitle">Uspostavite Konekciju</h2>
+                    <p class="retro-body mb-4" data-i18n="contactSubtitle">Prijavi se na naš BBS, ostavi poruku ili
+                        doniraj stari hardver!</p>
+                    <form class="retro-form text-start">
+                        <div class="mb-4">
+                            <label for="exampleInputEmail1" class="form-label text-neon-green fs-5"
+                                data-i18n="usernameLabel">Username
+                                (Email):</label>
+                            <input type="email" class="form-control retro-input" id="exampleInputEmail1"
+                                aria-describedby="emailHelp" placeholder="user@domain.com">
+                        </div>
+                        <div class="mb-4">
+                            <label for="exampleFormControlTextarea1" class="form-label text-neon-green fs-5"
+                                data-i18n="msgLabel">Poruka:</label>
+                            <textarea class="form-control retro-input" id="exampleFormControlTextarea1" rows="4"
+                                placeholder="Unesite text ovdje..."></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-retro w-100 py-3 text-uppercase fs-5 fw-bold"
+                            data-i18n="btnSend">Pošalji
+                            podatak (SEND)</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="py-4 text-center border-top-retro">
+        <div class="container">
+            <p class="mb-2 retro-sm text-neon-cyan fs-5" data-i18n="footerCopy">© 2026 Udruga RetroIT. Sva prava
+                pridržana.</p>
+            <p class="mb-0 crt-text opacity-75" style="font-size: 0.9rem;" data-i18n="footerOpt">Optimizirano za
+                Netscape Navigator 4.0 na
+                rezoluciji 800x600</p>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Custom JS -->
+    <script src="script.js"></script>
+</body>
+
+</html>
